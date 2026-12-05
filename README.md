@@ -1,47 +1,82 @@
-# Superstore Sales Analysis using Python
+# Superstore Sales Analysis Using Python
 
 ## Project Overview
-This project explores a Superstore sales dataset using Python. The goal is to analyse sales performance, profit, customer segments, products, and shipping information.
 
-## Objectives
-- Explore and understand the dataset.
-- Clean and prepare the data.
-- Analyse sales and profit.
+This project focuses on analyzing a sample Superstore sales dataset using Python.
+
+The purpose is to understand sales performance, product performance, customer segments, profitability, and shipping trends.
+
+## Business Objectives
+
+- Calculate total sales and total profit.
 - Identify top-performing products.
-- Examine customer segments and shipping methods.
-- Create visualisations to communicate findings.
+- Analyze customer segments.
+- Explore yearly and monthly sales trends.
+- Analyze shipping methods and shipping duration.
+- Generate business insights and recommendations.
+
+## Dataset Information
+
+- Dataset: Superstore Sample Dataset
+- Records: 100
+- Original columns: 32
+- Period: 2011–2014
 
 ## Tools and Technologies
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Google Colab / Jupyter Notebook
+- Google Colab
+- Jupyter Notebook
 
 ## Project Workflow
-1. Data loading and exploration
-2. Data cleaning and preparation
-3. Exploratory Data Analysis (EDA)
-4. Sales and profit analysis
-5. Data visualisation
-6. Business insights and recommendations
+
+1. Data Loading
+2. Data Exploration
+3. Data Cleaning
+4. Exploratory Data Analysis
+5. Data Visualization
+6. Business Insights
+7. Business Recommendations
+8. Project Conclusion
 
 ## Key Findings
-Add your actual findings from the completed analysis here.
 
-## Recommendations
-Add your recommendations based on the results here.
+- Total sales: 5,447
+- Total profit: 2,590.62
+- Total quantity sold: 383
+- Overall weighted profit margin: 47.56%
+- Top-selling product: Xerox 1919
+- Highest-selling customer segment: Consumer
+- Highest recorded sales year: 2013
 
-## Project Files
-- `Superstore_Sales_Analysis.ipynb` – Main analysis notebook
-- `requirements.txt` – Required Python libraries
-- `images/` – Project visualisations, if included
+## Business Recommendations
 
-## Dataset
-Describe the dataset and provide its original source here. If the dataset is not included in this repository, explain how to obtain it.
+- Investigate the performance of top-selling products.
+- Focus on understanding and retaining Consumer customers.
+- Monitor sales trends.
+- Evaluate shipping performance and costs.
+- Track product profitability.
+
+## Project Limitations
+
+This analysis uses a sample of 100 records. The dataset covers one city, one region, and one product subcategory. Therefore, the findings should not be generalized to the entire business.
 
 ## Author
-Your Name
 
-Aspiring Data Analyst | Python | Data Analysis | Data Visualisation
+Thamalee Shakeela
+
+## Dataset Source
+
+The dataset used in this project was obtained from Kaggle.
+
+Source: Kaggle
+
+Dataset: Superstore Sales Dataset
+
+Usage: Used for educational purposes and exploratory data analysis using Python.
+
+All credit for the original dataset goes to its respective creator.
